@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="./styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/0360c74d90.js" crossorigin="anonymous"></script>
+
+    <title>Doces Tradição</title>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <img class="logo" src="./img/Logotipo.png" alt="logo" id="logo-nav">
+
+        <div class="hamburger" onclick="toggleMenu ()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="menu" id="menu">
+            <li><a href="#inicio" class="menu-link" href="#">Início</a></li>
+            <li><a href="#produtos" class="menu-link" href="#">Produtos</a></li>
+            <li><a href="#sobre" class="menu-link" href="#">Sobre</a></li>
+            <li><a href="#contato" class="menu-contato" href="#">Contato</a></li>
+        </ul>
+
+    </nav>
+
+
+    <div class="container" id="inicio">
+        <div class="container-img"></div>
+        <button><a href="#contato">Fazer meu pedido agora!</a></button>
+    </div>
+
+
+    <section class="our-workour" id="produtos">
+        <h2 class="h2-our-workour"> <span>Conheça nosso trabalho</span> e permita-se provar
+            a diferença entre <br> o comum e o <u> EXTRAORDINÁRIO</u>. </h2>
+
+        <h2 class="h2-novo" style="display: none;">
+            Conheça nosso Trabalho.
+        </h2>
+
+        <div class="projetos-caixa">
+
+            <div class="projetos-inner">
+
+                <div class="projetos-card">
+                    <img src="./img/carrossel1.png" alt="Carrossel1" class="projetos-imagem" />
+                    <div class="caixa-textos-projeto">
+                        <h3 class="info-projetos">Ovos de Páscoa</h3>
+                        <p>
+                            Há mais de 35 anos levando tradição e sabor à mesa das famílias, encantando gerações e
+                            espalhando alegria por toda a região.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="projetos-card">
+                    <img src="./img/carrossel2.png" alt="Projeto 2" class="projetos-imagem" />
+                    <div class="caixa-textos-projeto">
+                        <h3 class="info-projetos">Bombom de Morango</h3>
+                        <p>
+                            Um bombom, mil emoções: morango, chocolate e puro prazer em cada mordida.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="projetos-card">
+                    <img src="./img/carrossel3.png" alt="Projeto 3" class="projetos-imagem" />
+                    <div class="caixa-textos-projeto">
+                        <h3 class="info-projetos">Italianinhos</h3>
+                        <p>
+                            Nossos Italianinhos conquistam corações por onde chegam. Feitos à mão, com todo carinho. Um
+                            verdadeiro sabor 100% artesanal
+                        </p>
+                    </div>
+                </div>
+
+                <div class="projetos-card">
+                    <img src="./img/carrossel4.png" alt="Projeto 4" class="projetos-imagem" />
+                    <div class="caixa-textos-projeto">
+                        <h3 class="info-projetos">Bolo no Pote</h3>
+                        <p class="paragrafo-projetos">
+                            Abra, prove e se apaixone: cada colherada revela texturas fofinhas e sabores em perfeita
+                            harmonia. Um pote inteiro feito para conquistar seu paladar e arrancar sorrisos.
+
+                        </p>
+                    </div>
+                </div>
+
+                <div class="projetos-card">
+                    <img src="./img/carrossel5.png" alt="Projeto 5" class="projetos-imagem" />
+                    <div class="caixa-textos-projeto">
+                        <h3 class="info-projetos">Bolo Vulcão </h3>
+                        <p>
+                            Descubra a explosão irresistível: massa fofinha de cenoura coberta por uma cascata cremosa
+                            de chocolate que transborda sabor em cada pedaço.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="arrows">
+                <div>
+                    <button id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+                </div>
+
+                <div>
+                    <button id="next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div>
+
+            <p class="product">Conheça todos os nossos Produtos:</p>
+
+            <div class="icones">
+
+                <a href="https://www.instagram.com/docestradicao21/?hl=pt-br" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/5515981162209" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+        <img class="sobre-img" src="./img/Raquel2.png" alt="">
+        <div class="text-sobre">
+            <h2>Um pouco sobre a história da <span>Tradição Doces</span></h2>
+            <p>Tudo começou em 1989, dentro de uma cozinha simples, mas cheia de amor e dedicação.
+                Naquela época, duas mulheres incríveis, minha mãe e minha tia, me mostraram que trabalhar de verdade é
+                muito mais do que produzir, é colocar carinho, responsabilidade, honestidade e respeito em cada detalhe.
+                <br>
+                Sou <span>Raquel Trevisani</span>, e carrego com orgulho tudo o que aprendi com elas. O que vem da
+                família vira herança, e herança boa se transforma em legado. Foi assim que nasceu a <span>Tradição
+                    Doces</span>: de mãos femininas fortes, que moldaram não apenas receitas, mas também valores.
+                <br>
+                Há mais de 35 anos, somos referência em ovos de Páscoa feitos de forma artesanal, com aquele sabor
+                que
+                aquece o coração e desperta lembranças da infância. E, há 2 anos, dei um novo passo: abri nossa
+                loja,
+                seguindo o aprendizado e a tradição da minha família, e levando ainda mais doçura para a vida de
+                cada
+                cliente.
+                <br>
+                A Tradição não é apenas sobre chocolate. É sobre família, sobre história, sobre amor transmitido em
+                cada
+                pedacinho. É sobre agradecer a cada cliente que, geração após geração, continua nos escolhendo para
+                estar presente nas suas celebrações.
+                <br>
+                🤎 De família, nasce a tradição. De tradição, nascem doces inesquecíveis.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact" id="contato">
+        <div class="contact-title">
+            <h2 class="h2contact">Faça seu <span>Pedido</span></h2>
+        </div>
+
+        <div class="contact-information">
+
+
+            <div class="contact-loja">
+                <h2 class="loja">Nossa Loja</h2>
+
+                <img class="nossaloja" src="./img/loja.png" alt="">
+
+                <p class="p-loja">Rua São José, 1385 - Cerquilho/SP</p>
+            </div>
+
+
+            <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+
+
+                <div class="name-email">
+                    <div class="grupo-form">
+                        <input placeholder="Nome" class="campo-form" id="nome" />
+                    </div>
+                    <div class="grupo-form">
+                        <input placeholder="Contato" class="campo-form" id="contact" />
+                    </div>
+                </div>
+
+                <div class="grupo-form">
+                    <textarea class="campo-form" placeholder="Faça o seu pedido:" rows="6" id="mensagem"></textarea>
+                </div>
+
+
+
+                <button type="submit" class="botao-form">Faça o seu pedido </button>
+
+            </form>
+
+
+    </section>
+
+
+
+    <footer>
+        <div class="footer-logo">
+            <p class="p-logo">© 2025. Todos os direitos reservados a </p>
+            <img class="p-img" src="./img/Logotipo.png" alt="Logotipo">
+        </div>
+
+        <div class="footer-dev">
+            <p class="dev">
+                Site desenvolvido por
+            </p>
+            <div>
+                <a href="https://ggarbelini.github.io/divmark/" target="_blank">
+                    <img class="logo-divmark" src="./img/DivMark.png" alt="">
+                </a>
+            </div>
+        </div>
+
+
+
+
+    </footer>
+
+</body>
+
+<script src="./script.js"></script>
+
+</html>
